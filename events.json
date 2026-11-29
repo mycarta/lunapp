@@ -52,21 +52,6 @@
       "ics_url": "https://www.oldconfidence.ca/events/first-of-bells-lunenburg?format=ical"
     },
     {
-      "title": "Ellita Gagner: Songs My Mother Taught Me",
-      "date": "2026-11-28",
-      "time": "7:00 PM",
-      "end_time": "8:30 PM",
-      "venue": "LAMP",
-      "location": "97 Kaulbach St, Lunenburg",
-      "description": "Canadian mezzo-soprano Ellita Gagner , currently based in Montreal, has been praised for her “gorgeous, warm tone and winning gamine personality.” She has performed leading and supporting roles across Canada with companies and ensembles including Opéra de Montréal, Opera Nova Scotia, the Brott Festival, Maritime Concert Opera, and Chorus Niagara.",
-      "url": "https://www.lampns.ca/events/ellita",
-      "ticket_url": "https://www.zeffy.com/en-CA/ticketing/ellita-gagner-mezzo-soprano",
-      "price": "$25",
-      "category": "festival",
-      "source": "lamp",
-      "ics_url": "https://www.lampns.ca/events/ellita?format=ical"
-    },
-    {
       "title": "CANCELLED - Victor Fraser - Tea & Scones Concert",
       "date": "2026-11-29",
       "time": "2:00 PM",
@@ -107,30 +92,6 @@
       "date": "2026-12-03"
     },
     {
-      "title": "The True Tale of Hansel & Gretel (Matinee) — South Shore Players",
-      "date": "2026-12-04",
-      "time": "2:00 PM",
-      "location": "123 Empire St, Bridgewater",
-      "venue": "South Shore Players",
-      "description": "A comedic adventure, written & directed by Issie Patterson. Shows daily at 2 PM (matinee) and 7 PM (evening). Tickets at SouthShorePlayers.ca.",
-      "url": "https://www.southshoreplayers.ca/tickets/",
-      "price": "Adults $25, Teens $15, Children $12",
-      "category": "arts",
-      "source": "manual_seed"
-    },
-    {
-      "title": "The True Tale of Hansel & Gretel (Evening) — South Shore Players",
-      "date": "2026-12-04",
-      "time": "7:00 PM",
-      "location": "123 Empire St, Bridgewater",
-      "venue": "South Shore Players",
-      "description": "A comedic adventure, written & directed by Issie Patterson. Shows daily at 2 PM (matinee) and 7 PM (evening). Tickets at SouthShorePlayers.ca.",
-      "url": "https://www.southshoreplayers.ca/tickets/",
-      "price": "Adults $25, Teens $15, Children $12",
-      "category": "arts",
-      "source": "manual_seed"
-    },
-    {
       "title": "\"THE CHRISTMAS TREE\" by the Lunenburg Theatre Collective: Dec. 4, 5 & 6",
       "date": "2026-12-04",
       "venue": "Lunenburg School of the Arts",
@@ -139,18 +100,6 @@
       "url": "https://lunenburgarts.org/news-events/the-christmas-tree-by-the-lunenburg-theatre-collective-dec-4-5-6/",
       "category": "community",
       "source": "school_of_arts"
-    },
-    {
-      "title": "The True Tale of Hansel & Gretel (Matinee) — South Shore Players",
-      "date": "2026-12-05",
-      "time": "2:00 PM",
-      "location": "123 Empire St, Bridgewater",
-      "venue": "South Shore Players",
-      "description": "A comedic adventure, written & directed by Issie Patterson. Shows daily at 2 PM (matinee) and 7 PM (evening). Tickets at SouthShorePlayers.ca.",
-      "url": "https://www.southshoreplayers.ca/tickets/",
-      "price": "Adults $25, Teens $15, Children $12",
-      "category": "arts",
-      "source": "manual_seed"
     },
     {
       "title": "Geoff and Glenn",
@@ -163,18 +112,6 @@
       "price": "$10 at the door, youth free (age 18 and under)",
       "category": "music",
       "source": "musique_royale"
-    },
-    {
-      "title": "The True Tale of Hansel & Gretel (Evening) — South Shore Players",
-      "date": "2026-12-05",
-      "time": "7:00 PM",
-      "location": "123 Empire St, Bridgewater",
-      "venue": "South Shore Players",
-      "description": "A comedic adventure, written & directed by Issie Patterson. Shows daily at 2 PM (matinee) and 7 PM (evening). Tickets at SouthShorePlayers.ca.",
-      "url": "https://www.southshoreplayers.ca/tickets/",
-      "price": "Adults $25, Teens $15, Children $12",
-      "category": "arts",
-      "source": "manual_seed"
     },
     {
       "title": "Piotr Kozłowski, piano",
@@ -200,30 +137,6 @@
       "description": "Annual holiday craft festival at the Lunenburg War Memorial Arena.",
       "url": "https://lunenburgchristmascraftfestival.com/",
       "category": "festival",
-      "source": "manual_seed"
-    },
-    {
-      "title": "The True Tale of Hansel & Gretel (Matinee) — South Shore Players",
-      "date": "2026-12-06",
-      "time": "2:00 PM",
-      "location": "123 Empire St, Bridgewater",
-      "venue": "South Shore Players",
-      "description": "A comedic adventure, written & directed by Issie Patterson. Shows daily at 2 PM (matinee) and 7 PM (evening). Tickets at SouthShorePlayers.ca.",
-      "url": "https://www.southshoreplayers.ca/tickets/",
-      "price": "Adults $25, Teens $15, Children $12",
-      "category": "arts",
-      "source": "manual_seed"
-    },
-    {
-      "title": "The True Tale of Hansel & Gretel (Evening) — South Shore Players",
-      "date": "2026-12-06",
-      "time": "7:00 PM",
-      "location": "123 Empire St, Bridgewater",
-      "venue": "South Shore Players",
-      "description": "A comedic adventure, written & directed by Issie Patterson. Shows daily at 2 PM (matinee) and 7 PM (evening). Tickets at SouthShorePlayers.ca.",
-      "url": "https://www.southshoreplayers.ca/tickets/",
-      "price": "Adults $25, Teens $15, Children $12",
-      "category": "arts",
       "source": "manual_seed"
     },
     {
@@ -276,42 +189,6 @@
       "source": "manual_seed"
     },
     {
-      "title": "The True Tale of Hansel & Gretel (Matinee) — South Shore Players",
-      "date": "2026-12-11",
-      "time": "2:00 PM",
-      "location": "123 Empire St, Bridgewater",
-      "venue": "South Shore Players",
-      "description": "A comedic adventure, written & directed by Issie Patterson. Shows daily at 2 PM (matinee) and 7 PM (evening). Tickets at SouthShorePlayers.ca.",
-      "url": "https://www.southshoreplayers.ca/tickets/",
-      "price": "Adults $25, Teens $15, Children $12",
-      "category": "arts",
-      "source": "manual_seed"
-    },
-    {
-      "title": "The True Tale of Hansel & Gretel (Evening) — South Shore Players",
-      "date": "2026-12-11",
-      "time": "7:00 PM",
-      "location": "123 Empire St, Bridgewater",
-      "venue": "South Shore Players",
-      "description": "A comedic adventure, written & directed by Issie Patterson. Shows daily at 2 PM (matinee) and 7 PM (evening). Tickets at SouthShorePlayers.ca.",
-      "url": "https://www.southshoreplayers.ca/tickets/",
-      "price": "Adults $25, Teens $15, Children $12",
-      "category": "arts",
-      "source": "manual_seed"
-    },
-    {
-      "title": "The True Tale of Hansel & Gretel (Matinee) — South Shore Players",
-      "date": "2026-12-12",
-      "time": "2:00 PM",
-      "location": "123 Empire St, Bridgewater",
-      "venue": "South Shore Players",
-      "description": "A comedic adventure, written & directed by Issie Patterson. Shows daily at 2 PM (matinee) and 7 PM (evening). Tickets at SouthShorePlayers.ca.",
-      "url": "https://www.southshoreplayers.ca/tickets/",
-      "price": "Adults $25, Teens $15, Children $12",
-      "category": "arts",
-      "source": "manual_seed"
-    },
-    {
       "title": "Holiday Jazz",
       "date": "2026-12-12",
       "time": "5:30 PM",
@@ -327,18 +204,6 @@
       "ics_url": "https://www.lampns.ca/events/holidayjazz?format=ical"
     },
     {
-      "title": "The True Tale of Hansel & Gretel (Evening) — South Shore Players",
-      "date": "2026-12-12",
-      "time": "7:00 PM",
-      "location": "123 Empire St, Bridgewater",
-      "venue": "South Shore Players",
-      "description": "A comedic adventure, written & directed by Issie Patterson. Shows daily at 2 PM (matinee) and 7 PM (evening). Tickets at SouthShorePlayers.ca.",
-      "url": "https://www.southshoreplayers.ca/tickets/",
-      "price": "Adults $25, Teens $15, Children $12",
-      "category": "arts",
-      "source": "manual_seed"
-    },
-    {
       "title": "Yuletide Market",
       "date": "2026-12-12",
       "time": "10 AM",
@@ -351,5 +216,5 @@
       "source": "school_of_arts"
     }
   ],
-  "last_updated": "2026-11-28T19:06:22-04:00"
+  "last_updated": "2026-11-28T22:21:31-04:00"
 }
