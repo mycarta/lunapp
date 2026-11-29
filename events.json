@@ -1,57 +1,6 @@
 {
   "events": [
     {
-      "title": "Christmas by the Sea Market",
-      "date": "2026-11-28",
-      "time": "12:00 PM",
-      "venue": "King Street",
-      "location": "King St, Lunenburg",
-      "description": "Holiday market on King Street. Part of the Light Up Lunenburg weekend.",
-      "url": "https://museum.novascotia.ca/whats-on/lighting-vessels",
-      "price": "Free",
-      "category": "community",
-      "source": "manual_seed"
-    },
-    {
-      "title": "Lunenburg Christmas Parade",
-      "date": "2026-11-28",
-      "time": "2:00 PM",
-      "venue": "Lincoln Street",
-      "location": "Lincoln St, Lunenburg",
-      "description": "Annual Christmas parade through the streets of Lunenburg. Part of the Light Up Lunenburg weekend.",
-      "url": "https://www.facebook.com/xmassea/",
-      "price": "Free",
-      "category": "community",
-      "source": "manual_seed"
-    },
-    {
-      "title": "Lighting of Trees",
-      "date": "2026-11-28",
-      "time": "6:00 PM",
-      "venue": "Lunenburg Heritage Bandstand",
-      "location": "Lunenburg",
-      "description": "Tree lighting ceremony at the Bandstand. Part of the Light Up Lunenburg weekend.",
-      "url": "https://museum.novascotia.ca/whats-on/lighting-vessels",
-      "price": "Free",
-      "category": "community",
-      "source": "manual_seed"
-    },
-    {
-      "title": "First of Bells - Encore Performance",
-      "date": "2026-11-28",
-      "time": "7:00 PM",
-      "end_time": "9:00 PM",
-      "venue": "Old Confidence Lodge",
-      "location": "3831 Nova Scotia 332, Riverport",
-      "description": "First of Bells reimagines the music of Cape Breton songwriters, tunesmiths, and musicians. The trio, consisting of guitar, bass, and drums, explores a golden era in Cape Breton music with fresh instrumental jazz interpretations of the Rankin Family, Rita MacNeil, Winston Scotty Fitzgerald, Don Palmer, and more. Just as jazz musicians have reinterpreted the music of artists like Bob Dylan, the Beatles, or Radiohead, First of Bells pays homage to Cape Breton musicians, whose impact has been just as significant to those raised here.",
-      "url": "https://www.oldconfidence.ca/events/first-of-bells-lunenburg",
-      "ticket_url": "https://www.eventbrite.ca/e/first-of-bells-tickets-2003511615174?aff=oddtdtcreator",
-      "price": "$25 + fees",
-      "category": "music",
-      "source": "old_confidence_lodge",
-      "ics_url": "https://www.oldconfidence.ca/events/first-of-bells-lunenburg?format=ical"
-    },
-    {
       "title": "CANCELLED - Victor Fraser - Tea & Scones Concert",
       "date": "2026-11-29",
       "time": "2:00 PM",
@@ -214,7 +163,22 @@
       "url": "https://lunenburgarts.org/news-events/yuletide-market-2/",
       "category": "community",
       "source": "school_of_arts"
+    },
+    {
+      "title": "Added Show - BILLY JOEL Tribute Concert",
+      "date": "2026-12-13",
+      "time": "2:00 PM",
+      "end_time": "4:00 PM",
+      "venue": "Old Confidence Lodge",
+      "location": "3831 Nova Scotia 332, Riverport",
+      "description": "Sun, Dec 13 • 2 PM $25 + fees • $30 at the door Added Show by Popular Demand An afternoon of your favourite Billy Joel Hits - Piano Man! Only the Good Die Young! Uptown Girl!",
+      "url": "https://www.oldconfidence.ca/events/billy-joel-lunenburg-2",
+      "ticket_url": "https://www.eventbrite.ca/e/added-show-billy-joel-tribute-night-tickets-2004834691531?aff=oddtdtcreator",
+      "price": "$25 + fees",
+      "category": "music",
+      "source": "old_confidence_lodge",
+      "ics_url": "https://www.oldconfidence.ca/events/billy-joel-lunenburg-2?format=ical"
     }
   ],
-  "last_updated": "2026-11-28T22:21:31-04:00"
+  "last_updated": "2026-11-29T07:06:24-04:00"
 }
