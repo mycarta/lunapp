@@ -1,19 +1,6 @@
 {
   "events": [
     {
-      "title": "Lunenburg Farmers Market",
-      "time": "8:00 AM",
-      "end_time": "12:00 PM",
-      "venue": "Lunenburg Community Centre",
-      "location": "Blockhouse Hill Rd, Lunenburg",
-      "description": "Weekly farmers market with local produce, meat, seafood, baked goods, and artisan vendors.",
-      "url": "https://lunenburgfarmersmarketns.ca/",
-      "price": "Free",
-      "category": "community",
-      "source": "manual_seed",
-      "date": "2026-12-03"
-    },
-    {
       "title": "\"THE CHRISTMAS TREE\" by the Lunenburg Theatre Collective: Dec. 4, 5 & 6",
       "date": "2026-12-04",
       "venue": "Lunenburg School of the Arts",
@@ -164,7 +151,22 @@
       "category": "community",
       "source": "manual_seed",
       "date": "2026-12-17"
+    },
+    {
+      "title": "The Wonderful Music of Disney",
+      "date": "2026-12-18",
+      "time": "7:00 PM",
+      "end_time": "9:00 PM",
+      "venue": "Old Confidence Lodge",
+      "location": "3831 Nova Scotia 332, Riverport",
+      "description": "Just in time for the holidays, the Old Confidence Lodge theatre troupe is presenting your favourite songs from the Disney vault. With classic tunes, creative covers, and a few surprises, this family-friendly tribute concert has something for everyone!",
+      "url": "https://www.oldconfidence.ca/events/disney-lunenburg-holidays",
+      "ticket_url": "https://www.eventbrite.ca/e/the-wonderful-music-of-disney-tickets-2004890457328?aff=oddtdtcreator&keep_tld=true",
+      "price": "$25 General Admission",
+      "category": "music",
+      "source": "old_confidence_lodge",
+      "ics_url": "https://www.oldconfidence.ca/events/disney-lunenburg-holidays?format=ical"
     }
   ],
-  "last_updated": "2026-12-03T19:09:43-04:00"
+  "last_updated": "2026-12-04T07:06:54-04:00"
 }
