@@ -1,17 +1,6 @@
 {
   "events": [
     {
-      "title": "Lunenburg Christmas Craft Festival",
-      "date": "2026-12-06",
-      "time": "TBA",
-      "venue": "Lunenburg War Memorial Arena",
-      "location": "15 Green St, Lunenburg",
-      "description": "Annual holiday craft festival at the Lunenburg War Memorial Arena.",
-      "url": "https://lunenburgchristmascraftfestival.com/",
-      "category": "festival",
-      "source": "manual_seed"
-    },
-    {
       "title": "Messiah",
       "date": "2026-12-08",
       "time": "7:00 PM",
@@ -133,5 +122,5 @@
       "source": "musique_royale"
     }
   ],
-  "last_updated": "2026-12-06T19:06:11-04:00"
+  "last_updated": "2026-12-07T07:07:38-04:00"
 }
