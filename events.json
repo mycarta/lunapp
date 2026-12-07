@@ -81,6 +81,21 @@
       "ics_url": "https://www.oldconfidence.ca/events/billy-joel-lunenburg-2?format=ical"
     },
     {
+      "title": "Debussy: The Études that Changed the World",
+      "date": "2026-12-15",
+      "time": "10:00 AM",
+      "end_time": "12:00 PM",
+      "venue": "LAMP",
+      "location": "97 Kaulbach St, Lunenburg",
+      "description": "In 1915, Claude Debussy, composer of Claire de Lune and many of France's most celebrated piano works, was in the midst of personal and cultural turmoil: sick with late stage cancer and feeling helpless in the face of World War I, he was unable to compose. Fleeing Paris for the coast of Normandy, he suddenly writes twelve piano études (or studies) in less than three months, changing the piano world forever. How can these études help our own \"studies\" and understanding of French music, culture and the relationship between artistic masterpieces and the world events that surround them?",
+      "url": "https://www.lampns.ca/events/debussy",
+      "ticket_url": "https://form.jotform.com/263142933337255",
+      "price": "Free",
+      "category": "music",
+      "source": "lamp",
+      "ics_url": "https://www.lampns.ca/events/debussy?format=ical"
+    },
+    {
       "title": "Lunenburg Farmers Market",
       "time": "8:00 AM",
       "end_time": "12:00 PM",
@@ -122,5 +137,5 @@
       "source": "musique_royale"
     }
   ],
-  "last_updated": "2026-12-07T13:07:06-04:00"
+  "last_updated": "2026-12-07T19:07:10-04:00"
 }
