@@ -1,19 +1,6 @@
 {
   "events": [
     {
-      "title": "Messiah",
-      "date": "2026-12-08",
-      "time": "7:00 PM",
-      "venue": "St. John's Anglican Church",
-      "location": "64 Townsend St, Lunenburg",
-      "description": "Musique Royale welcomes the return of one of the most beloved works in the classical repertoire, George Frideric Handel’s Messiah , with two performances this December in Lunenburg and Wolfville. Bringing together some of Canada’s finest emerging artists, Ménestrel presents an intimate, historically informed interpretation of Handel’s masterpiece, inviting audiences to experience the beauty and power of this cherished holiday tradition. Composed in just 24 days in 1741, Messiah has become one of the most celebrated works in Western music, bringing generations of listeners together each…",
-      "url": "https://musiqueroyale.com/event/2026/2026-12-09-messiah/",
-      "ticket_url": "https://www.canadahelps.org/en/charities/musique-royale-a-treasury-of-music-from-our-historic-past/events/menestrel-messiah-in-lunenburg-2026",
-      "price": "$25 advance, $30 at the door, youth free (18 and under)",
-      "category": "music",
-      "source": "musique_royale"
-    },
-    {
       "title": "Lunenburg Farmers Market",
       "time": "8:00 AM",
       "end_time": "12:00 PM",
@@ -137,5 +124,5 @@
       "source": "musique_royale"
     }
   ],
-  "last_updated": "2026-12-08T19:06:47-04:00"
+  "last_updated": "2026-12-09T07:08:33-04:00"
 }
