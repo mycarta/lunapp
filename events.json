@@ -86,6 +86,19 @@
       "ics_url": "https://www.oldconfidence.ca/events/disney-lunenburg-holidays?format=ical"
     },
     {
+      "title": "A Chorister's Christmas 2026",
+      "date": "2026-12-19",
+      "time": "4:00 PM",
+      "venue": "St. John's Anglican Church",
+      "location": "64 Townsend St, Lunenburg",
+      "description": "Capella Regalis Men & Boys Choir, directed by Nick Halley, will return to the historic Saint John’s Anglican Church in Lunenburg for a performance of its cherished annual Christmas concert series now in its 17th year, presented by Musique Royale. The concert program will feature a fresh slate of carols, both ancient and modern, arranged for choir, trumpet, horn, and organ. Capella Regalis South Shore Program choristers will make a special guest appearance! This concert is a fundraiser for Lunenburg Food Bank & Second Story Women’s Centre. Capella Regalis CAPELLA REGALIS CHOIRS is a Canadian…",
+      "url": "https://musiqueroyale.com/event/2026/2026-12-19-a-choristers-christmas/",
+      "ticket_url": "https://www.canadahelps.org/en/charities/musique-royale-a-treasury-of-music-from-our-historic-past/events/a-choristers-christmas-2026",
+      "price": "$25 advance, $30 at the door, youth free (18 and under)",
+      "category": "music",
+      "source": "musique_royale"
+    },
+    {
       "title": "Lunenburg Farmers Market",
       "time": "8:00 AM",
       "end_time": "12:00 PM",
@@ -99,5 +112,5 @@
       "date": "2026-12-24"
     }
   ],
-  "last_updated": "2026-12-11T19:09:08-04:00"
+  "last_updated": "2026-12-12T07:07:02-04:00"
 }
