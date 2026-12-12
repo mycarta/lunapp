@@ -367,6 +367,10 @@ def _expand_recurring_seed(
     must specify ``day_of_week`` (e.g. ``"Thursday"``); recurrence and
     day_of_week are stripped from the expanded entries so they look
     identical to per-date seeds downstream.
+
+    Optional ``skip_dates`` (list of ``YYYY-MM-DD``) drops individual
+    occurrences, e.g. a holiday week when the event moves to another day
+    (seed the replacement as its own one-off entry).
     """
     if seed.get("recurrence") != "weekly":
         return [seed]
@@ -376,12 +380,13 @@ def _expand_recurring_seed(
                     seed.get("title"), seed.get("day_of_week"))
         return []
     target_dow = _WEEKDAY_LONG.index(dow_name)
+    skip = {str(s).strip() for s in (seed.get("skip_dates") or [])}
     template = {k: v for k, v in seed.items()
-                if k not in ("recurrence", "day_of_week")}
+                if k not in ("recurrence", "day_of_week", "skip_dates")}
     out: list[dict] = []
     for offset in range(window_days + 1):
         d = today + timedelta(days=offset)
-        if d.weekday() == target_dow:
+        if d.weekday() == target_dow and d.strftime("%Y-%m-%d") not in skip:
             entry = dict(template)
             entry["date"] = d.strftime("%Y-%m-%d")
             out.append(entry)
@@ -419,6 +424,42 @@ def load_manual_seeds() -> list[dict]:
     for seed in valid:
         expanded.extend(_expand_recurring_seed(seed, today, WINDOW_DAYS))
     return expanded
+
+
+def active_notices(raw: object, today: _date) -> list[dict]:
+    """Return the notices that should show today.
+
+    Each notice is ``{"text": ..., "show_until": "YYYY-MM-DD"}``, with an
+    optional ``"show_from"``. Both dates are inclusive; a notice with no
+    ``show_until`` shows until it's removed from the file. Malformed
+    entries are skipped rather than failing the run.
+    """
+    out: list[dict] = []
+    for n in raw if isinstance(raw, list) else []:
+        if not isinstance(n, dict) or not str(n.get("text") or "").strip():
+            continue
+        try:
+            start = _date.fromisoformat(n["show_from"]) if n.get("show_from") else None
+            end = _date.fromisoformat(n["show_until"]) if n.get("show_until") else None
+        except (TypeError, ValueError):
+            LOG.warning("notice has a bad show_from/show_until: %r", n)
+            continue
+        if (start and today < start) or (end and today > end):
+            continue
+        out.append({k: n[k] for k in ("text", "show_from", "show_until") if n.get(k)})
+    return out
+
+
+def load_notices(today: _date) -> list[dict]:
+    """Load app-wide notices from manual_seeds.json's top-level
+    ``notices`` list (shown as a banner above the event list)."""
+    if not MANUAL_SEEDS_PATH.exists():
+        return []
+    try:
+        data = json.loads(MANUAL_SEEDS_PATH.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        return []  # load_manual_seeds() already logs this
+    return active_notices(data.get("notices") if isinstance(data, dict) else None, today)
 
 
 def _expand_date_range(event: dict, today: _date, window_days: int) -> list[dict]:
@@ -1302,6 +1343,10 @@ def main() -> int:
         "events": events,
         "last_updated": last_updated,
     }
+    notices = load_notices(now.date())
+    if notices:
+        payload["notices"] = notices
+        LOG.info("%d active notice(s)", len(notices))
     OUTPUT_PATH.write_text(
         json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",

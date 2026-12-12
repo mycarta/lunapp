@@ -146,6 +146,30 @@ a:hover, a:focus { color: var(--green-dark); }
   margin: 0 0 1rem;
 }
 
+/* App-wide notice (manual_seeds.json "notices") — festive red, bold,
+   meant to be impossible to miss, e.g. a holiday schedule change. */
+.notice {
+  background: #FDEDEC;
+  border: 2px solid #B3201B;
+  border-left-width: 6px;
+  border-radius: var(--radius);
+  color: #8E1A15;
+  font-weight: 700;
+  font-size: 1.05rem;
+  line-height: 1.4;
+  padding: 0.85rem 1rem;
+  margin: 0 0 1rem;
+}
+
+.notice__label {
+  display: block;
+  color: #B3201B;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  font-size: 0.95rem;
+  margin-bottom: 0.2rem;
+}
+
 /* ----- Day group ----- */
 .day-group {
   margin: 2rem 0 1.25rem;

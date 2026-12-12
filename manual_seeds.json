@@ -22,16 +22,34 @@
       {"name": "Lunenburg Doc Fest", "typical_month": "September (late, 5 days)", "url": "https://www.lunenburgdocfest.com/", "notes": "Film schedule and single-film tickets live on eventive (2026: https://2026ldf.eventive.org/schedule), not the festival site. Seed one 'All Day' card per festival day naming that day's screenings; lead with the individual ticket price, not pass prices. Old Confidence Lodge's parser picks up the Riverport screening on its own. Separately, the festival runs Docs on the Dock, outdoor screenings at Zwicker Wharf through August and September. Those are weather-dependent and get pushed to rain dates that are announced only on lunenburgdocfest.com, never on eventive, so check the festival site itself before seeding any of them. Listing rule: every in-area screening in the programme goes on that day's card; the only exclusion is geography (e.g. Shelburne, Halifax, Liverpool, Chester screenings), never content. Dedup: keep venue 'Multiple venues' and time 'All Day' on the day cards (and on any future multi-day festival card). Those two values are what let the cards coexist with real screenings from parsers: the substring and shared-keyword dedup passes in scrape.py both require overlapping venues before comparing titles, and the shared-keyword pass also needs parseable, overlapping times, which 'All Day' never is. Known limit: the card format can't really carry a list of screenings. Event descriptions are clamped to 3 lines with no way to expand them, so on a phone most of a day's films are hidden behind the ellipsis. The 2026 fix was text-only: a one-line price and descriptions that start straight in on film titles. A structural fix is deferred; decide on one before the 2027 season. It should work for any event made up of sub-events (festivals, multi-act programmes), not as a Doc Fest special case."}
     ]
   },
+  "_notices_help": "App-wide notices shown in a red box above the event list. Each: text, optional show_from, show_until (YYYY-MM-DD, inclusive). Expired notices drop off automatically.",
+  "notices": [
+    {"text": "Christmas week Farmers Market is on Tuesday, December 22, 8 AM to 11 AM (no Thursday market on December 24).", "show_until": "2026-12-22"}
+  ],
   "events": [
     {
       "title": "Lunenburg Farmers Market",
       "recurrence": "weekly",
       "day_of_week": "Thursday",
+      "skip_dates": ["2026-12-24"],
       "time": "8:00 AM",
       "end_time": "12:00 PM",
       "venue": "Lunenburg Community Centre",
       "location": "Blockhouse Hill Rd, Lunenburg",
       "description": "Weekly farmers market with local produce, meat, seafood, baked goods, and artisan vendors.",
+      "url": "https://lunenburgfarmersmarketns.ca/",
+      "price": "Free",
+      "category": "community",
+      "source": "manual_seed"
+    },
+    {
+      "title": "Lunenburg Farmers Market",
+      "date": "2026-12-22",
+      "time": "8:00 AM",
+      "end_time": "11:00 AM",
+      "venue": "Lunenburg Community Centre",
+      "location": "Blockhouse Hill Rd, Lunenburg",
+      "description": "Christmas week market, moved to Tuesday this week (no Thursday market on December 24). Local produce, meat, seafood, baked goods, and artisan vendors.",
       "url": "https://lunenburgfarmersmarketns.ca/",
       "price": "Free",
       "category": "community",

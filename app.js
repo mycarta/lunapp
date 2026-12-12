@@ -266,6 +266,20 @@ async function loadEvents() {
   if (status) status.remove();
   container.replaceChildren();
 
+  // App-wide notices (from manual_seeds.json via the scraper). Also
+  // re-check show_until here so a notice disappears on time even if the
+  // phone is showing an older saved copy of events.json.
+  const todayKey = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
+  for (const n of data.notices || []) {
+    if (!n || !n.text) continue;
+    if (n.show_until && todayKey > n.show_until) continue;
+    if (n.show_from && todayKey < n.show_from) continue;
+    container.appendChild(el("div", { className: "notice", role: "note" }, [
+      el("strong", { className: "notice__label", text: "NOTICE" }),
+      el("span", { className: "notice__text", text: n.text })
+    ]));
+  }
+
   if (isStale) {
     const when = lastUpdatedDate.toLocaleDateString(undefined, {
       month: "short", day: "numeric"
