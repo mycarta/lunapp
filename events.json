@@ -1,21 +1,6 @@
 {
   "events": [
     {
-      "title": "Added Show - BILLY JOEL Tribute Concert",
-      "date": "2026-12-13",
-      "time": "2:00 PM",
-      "end_time": "4:00 PM",
-      "venue": "Old Confidence Lodge",
-      "location": "3831 Nova Scotia 332, Riverport",
-      "description": "Sun, Dec 13 • 2 PM $25 + fees • $30 at the door Added Show by Popular Demand An afternoon of your favourite Billy Joel Hits - Piano Man! Only the Good Die Young! Uptown Girl!",
-      "url": "https://www.oldconfidence.ca/events/billy-joel-lunenburg-2",
-      "ticket_url": "https://www.eventbrite.ca/e/added-show-billy-joel-tribute-night-tickets-2004834691531?aff=oddtdtcreator",
-      "price": "$25 + fees",
-      "category": "music",
-      "source": "old_confidence_lodge",
-      "ics_url": "https://www.oldconfidence.ca/events/billy-joel-lunenburg-2?format=ical"
-    },
-    {
       "title": "Debussy: The Études that Changed the World",
       "date": "2026-12-15",
       "time": "10:00 AM",
@@ -85,7 +70,7 @@
       "source": "manual_seed"
     }
   ],
-  "last_updated": "2026-12-13T19:07:34-04:00",
+  "last_updated": "2026-12-14T07:09:07-04:00",
   "notices": [
     {
       "text": "Christmas week Farmers Market is on Tuesday, December 22, 8 AM to 11 AM (no Thursday market on December 24).",
