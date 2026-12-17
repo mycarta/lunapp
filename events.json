@@ -29,19 +29,6 @@
       "ics_url": "https://www.oldconfidence.ca/events/disney-lunenburg-holidays?format=ical"
     },
     {
-      "title": "A Chorister's Christmas 2026",
-      "date": "2026-12-19",
-      "time": "4:00 PM",
-      "venue": "St. John's Anglican Church",
-      "location": "64 Townsend St, Lunenburg",
-      "description": "Capella Regalis Men & Boys Choir, directed by Nick Halley, will return to the historic Saint John’s Anglican Church in Lunenburg for a performance of its cherished annual Christmas concert series now in its 17th year, presented by Musique Royale. The concert program will feature a fresh slate of carols, both ancient and modern, arranged for choir, trumpet, horn, and organ. Capella Regalis South Shore Program choristers will make a special guest appearance! This concert is a fundraiser for Lunenburg Food Bank & Second Story Women’s Centre. Capella Regalis CAPELLA REGALIS CHOIRS is a Canadian…",
-      "url": "https://musiqueroyale.com/event/2026/2026-12-19-a-choristers-christmas/",
-      "ticket_url": "https://www.canadahelps.org/en/charities/musique-royale-a-treasury-of-music-from-our-historic-past/events/a-choristers-christmas-2026",
-      "price": "$25 advance, $30 at the door, youth free (18 and under)",
-      "category": "music",
-      "source": "musique_royale"
-    },
-    {
       "title": "Lunenburg Farmers Market",
       "date": "2026-12-22",
       "time": "8:00 AM",
@@ -53,9 +40,48 @@
       "price": "Free",
       "category": "community",
       "source": "manual_seed"
+    },
+    {
+      "title": "Lunenburg Farmers Market",
+      "time": "8:00 AM",
+      "end_time": "12:00 PM",
+      "venue": "Lunenburg Community Centre",
+      "location": "Blockhouse Hill Rd, Lunenburg",
+      "description": "Weekly farmers market with local produce, meat, seafood, baked goods, and artisan vendors.",
+      "url": "https://lunenburgfarmersmarketns.ca/",
+      "price": "Free",
+      "category": "community",
+      "source": "manual_seed",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Family-Friendly New Year’s Eve 2027",
+      "date": "2026-12-31",
+      "time": "4:00 PM",
+      "end_time": "6:00 PM",
+      "venue": "Old Confidence Lodge",
+      "location": "3831 Nova Scotia 332, Riverport",
+      "description": "Thurs, Dec 31 • 4 - 6:30 PM 4 PM - All Ages Dance 5:59 PM Countdown to the New Year 6 PM - Balloon Drop",
+      "url": "https://www.oldconfidence.ca/events/new-years-eve-lunenburg-d5mgw",
+      "category": "dance",
+      "source": "old_confidence_lodge",
+      "ics_url": "https://www.oldconfidence.ca/events/new-years-eve-lunenburg-d5mgw?format=ical"
+    },
+    {
+      "title": "New Year’s Eve Drag Show & Dance 2027",
+      "date": "2026-12-31",
+      "venue": "Old Confidence Lodge",
+      "location": "3831 Nova Scotia 332, Riverport",
+      "description": "Thurs, Dec 31 • 8 PM $35 + fees , or $99 with dinner at Dear Emma Pizza & Wine Bar Ring in the New Year at the hottest party on the South Shore! Get your tickets now; last year we sold out !",
+      "url": "https://www.oldconfidence.ca/events/new-years-eve-lunenburg",
+      "ticket_url": "https://www.eventbrite.com/e/new-years-eve-old-confidence-lodge-tickets-2004707778932?aff=oddtdtcreator&keep_tld=true",
+      "price": "$35 + fees",
+      "category": "theater",
+      "source": "old_confidence_lodge",
+      "ics_url": "https://www.oldconfidence.ca/events/new-years-eve-lunenburg?format=ical"
     }
   ],
-  "last_updated": "2026-12-16T19:05:45-04:00",
+  "last_updated": "2026-12-17T07:06:14-04:00",
   "notices": [
     {
       "text": "Christmas week Farmers Market is on Tuesday, December 22, 8 AM to 11 AM (no Thursday market on December 24).",
