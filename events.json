@@ -1,21 +1,6 @@
 {
   "events": [
     {
-      "title": "The Wonderful Music of Disney",
-      "date": "2026-12-18",
-      "time": "7:00 PM",
-      "end_time": "9:00 PM",
-      "venue": "Old Confidence Lodge",
-      "location": "3831 Nova Scotia 332, Riverport",
-      "description": "Just in time for the holidays, the Old Confidence Lodge theatre troupe is presenting your favourite songs from the Disney vault. With classic tunes, creative covers, and a few surprises, this family-friendly tribute concert has something for everyone!",
-      "url": "https://www.oldconfidence.ca/events/disney-lunenburg-holidays",
-      "ticket_url": "https://www.eventbrite.ca/e/the-wonderful-music-of-disney-tickets-2004890457328?aff=oddtdtcreator&keep_tld=true",
-      "price": "$25 General Admission",
-      "category": "music",
-      "source": "old_confidence_lodge",
-      "ics_url": "https://www.oldconfidence.ca/events/disney-lunenburg-holidays?format=ical"
-    },
-    {
       "title": "A Chorister's Christmas 2026",
       "date": "2026-12-19",
       "time": "4:00 PM",
@@ -79,9 +64,22 @@
       "category": "theater",
       "source": "old_confidence_lodge",
       "ics_url": "https://www.oldconfidence.ca/events/new-years-eve-lunenburg?format=ical"
+    },
+    {
+      "title": "Sunreturn",
+      "date": "2027-01-02",
+      "time": "2:00 PM",
+      "venue": "Lunenburg School of the Arts",
+      "location": "6 Prince St, Lunenburg",
+      "description": "Join Musique Royale for Sunreturn, a musical celebration of the changing seasons, and the spirit of the twelve days of Christmas. Featuring sacred songs and spirited dance tunes spanning the medieval era to the 18th century, Sunreturn brings together three accomplished musicians with deep roots in traditional music: Jude Pelley (bouzouki, vocals), Charlie Wilson (flutes), and Ellen Gibling (harp). Concerts take place in Arichat, West New Annan, Annapolis Royal and Lunenburg. Raised on Nova Scotia’s South Shore, Jude Pelley draws on a rich background in folk, bluegrass, and Scandinavian…",
+      "url": "https://musiqueroyale.com/event/2027/2027-01-02-sunreturn/",
+      "ticket_url": "https://www.canadahelps.org/en/charities/musique-royale-a-treasury-of-music-from-our-historic-past/events/sunreturn-in-arichat",
+      "price": "$10 at the door (youth free, age 18 and under)",
+      "category": "music",
+      "source": "musique_royale"
     }
   ],
-  "last_updated": "2026-12-18T19:05:15-04:00",
+  "last_updated": "2026-12-19T07:05:39-04:00",
   "notices": [
     {
       "text": "Christmas week Farmers Market is on Tuesday, December 22, 8 AM to 11 AM (no Thursday market on December 24).",
