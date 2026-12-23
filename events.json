@@ -38,7 +38,20 @@
       "category": "theater",
       "source": "old_confidence_lodge",
       "ics_url": "https://www.oldconfidence.ca/events/new-years-eve-lunenburg?format=ical"
+    },
+    {
+      "title": "Sunreturn",
+      "date": "2027-01-02",
+      "time": "2:00 PM",
+      "venue": "Lunenburg School of the Arts",
+      "location": "6 Prince St, Lunenburg",
+      "description": "Join Musique Royale for Sunreturn, a musical celebration of the changing seasons, and the spirit of the twelve days of Christmas. Featuring sacred songs and spirited dance tunes spanning the medieval era to the 18th century, Sunreturn brings together three accomplished musicians with deep roots in traditional music: Jude Pelley (bouzouki, vocals), Charlie Wilson (flutes), and Ellen Gibling (harp). Concerts take place in Arichat, West New Annan, Annapolis Royal and Lunenburg. Raised on Nova Scotia’s South Shore, Jude Pelley draws on a rich background in folk, bluegrass, and Scandinavian…",
+      "url": "https://musiqueroyale.com/event/2027/2027-01-02-sunreturn/",
+      "ticket_url": "https://www.canadahelps.org/en/charities/musique-royale-a-treasury-of-music-from-our-historic-past/events/sunreturn-in-arichat",
+      "price": "$10 at the door (youth free, age 18 and under)",
+      "category": "music",
+      "source": "musique_royale"
     }
   ],
-  "last_updated": "2026-12-23T13:06:38-04:00"
+  "last_updated": "2026-12-23T19:06:05-04:00"
 }
