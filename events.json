@@ -2,19 +2,6 @@
   "events": [
     {
       "title": "Lunenburg Farmers Market",
-      "date": "2026-12-22",
-      "time": "8:00 AM",
-      "end_time": "11:00 AM",
-      "venue": "Lunenburg Community Centre",
-      "location": "Blockhouse Hill Rd, Lunenburg",
-      "description": "Christmas week market, moved to Tuesday this week (no Thursday market on December 24). Local produce, meat, seafood, baked goods, and artisan vendors.",
-      "url": "https://lunenburgfarmersmarketns.ca/",
-      "price": "Free",
-      "category": "community",
-      "source": "manual_seed"
-    },
-    {
-      "title": "Lunenburg Farmers Market",
       "time": "8:00 AM",
       "end_time": "12:00 PM",
       "venue": "Lunenburg Community Centre",
@@ -66,11 +53,5 @@
       "source": "musique_royale"
     }
   ],
-  "last_updated": "2026-12-22T19:06:10-04:00",
-  "notices": [
-    {
-      "text": "Christmas week Farmers Market is on Tuesday, December 22, 8 AM to 11 AM (no Thursday market on December 24).",
-      "show_until": "2026-12-22"
-    }
-  ]
+  "last_updated": "2026-12-23T07:06:17-04:00"
 }
