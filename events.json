@@ -51,7 +51,20 @@
       "price": "$10 at the door (youth free, age 18 and under)",
       "category": "music",
       "source": "musique_royale"
+    },
+    {
+      "title": "Lunenburg Farmers Market",
+      "time": "8:00 AM",
+      "end_time": "12:00 PM",
+      "venue": "Lunenburg Community Centre",
+      "location": "Blockhouse Hill Rd, Lunenburg",
+      "description": "Weekly farmers market with local produce, meat, seafood, baked goods, and artisan vendors.",
+      "url": "https://lunenburgfarmersmarketns.ca/",
+      "price": "Free",
+      "category": "community",
+      "source": "manual_seed",
+      "date": "2027-01-07"
     }
   ],
-  "last_updated": "2026-12-23T19:06:05-04:00"
+  "last_updated": "2026-12-24T07:06:14-04:00"
 }
