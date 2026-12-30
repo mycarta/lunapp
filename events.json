@@ -40,17 +40,16 @@
       "ics_url": "https://www.oldconfidence.ca/events/new-years-eve-lunenburg?format=ical"
     },
     {
-      "title": "Sunreturn",
+      "title": "\"Sunreturn\" Musique Royale Cookie Concert",
       "date": "2027-01-02",
-      "time": "2:00 PM",
+      "time": "2 PM",
       "venue": "Lunenburg School of the Arts",
       "location": "6 Prince St, Lunenburg",
-      "description": "Join Musique Royale for Sunreturn, a musical celebration of the changing seasons, and the spirit of the twelve days of Christmas. Featuring sacred songs and spirited dance tunes spanning the medieval era to the 18th century, Sunreturn brings together three accomplished musicians with deep roots in traditional music: Jude Pelley (bouzouki, vocals), Charlie Wilson (flutes), and Ellen Gibling (harp). Concerts take place in Arichat, West New Annan, Annapolis Royal and Lunenburg. Raised on Nova Scotia’s South Shore, Jude Pelley draws on a rich background in folk, bluegrass, and Scandinavian…",
-      "url": "https://musiqueroyale.com/event/2027/2027-01-02-sunreturn/",
-      "ticket_url": "https://www.canadahelps.org/en/charities/musique-royale-a-treasury-of-music-from-our-historic-past/events/sunreturn-in-arichat",
-      "price": "$10 at the door (youth free, age 18 and under)",
+      "description": "Musique Royale invites you to welcome the New Year with Sunreturn , a musical celebration of the winter season, the return of the light, and the traditions surrounding the twelve days of Christmas. Join us on Saturday January 2 at 2 pm at the Lunenburg School of the Arts for an enchanting afternoon of music featuring Jude Pelley (bouzouki and vocals), Ellen Gibling (harp), and Charlie Wilson (Irish flute and vocals). From beautiful medieval sacred songs to spirited dance tunes of the 18th…",
+      "url": "https://lunenburgarts.org/news-events/sunreturn-musique-royale-cookie-concert/",
+      "price": "$10 at the door, free for youth aged 18 and under",
       "category": "music",
-      "source": "musique_royale"
+      "source": "school_of_arts"
     },
     {
       "title": "Lunenburg Farmers Market",
@@ -66,5 +65,5 @@
       "date": "2027-01-07"
     }
   ],
-  "last_updated": "2026-12-30T13:06:16-04:00"
+  "last_updated": "2026-12-30T19:06:45-04:00"
 }
