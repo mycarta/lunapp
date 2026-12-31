@@ -40,16 +40,17 @@
       "ics_url": "https://www.oldconfidence.ca/events/new-years-eve-lunenburg?format=ical"
     },
     {
-      "title": "\"Sunreturn\" Musique Royale Cookie Concert",
+      "title": "Sunreturn",
       "date": "2027-01-02",
-      "time": "2 PM",
+      "time": "2:00 PM",
       "venue": "Lunenburg School of the Arts",
       "location": "6 Prince St, Lunenburg",
-      "description": "Musique Royale invites you to welcome the New Year with Sunreturn , a musical celebration of the winter season, the return of the light, and the traditions surrounding the twelve days of Christmas. Join us on Saturday January 2 at 2 pm at the Lunenburg School of the Arts for an enchanting afternoon of music featuring Jude Pelley (bouzouki and vocals), Ellen Gibling (harp), and Charlie Wilson (Irish flute and vocals). From beautiful medieval sacred songs to spirited dance tunes of the 18th…",
-      "url": "https://lunenburgarts.org/news-events/sunreturn-musique-royale-cookie-concert/",
-      "price": "$10 at the door, free for youth aged 18 and under",
+      "description": "Join Musique Royale for Sunreturn, a musical celebration of the changing seasons, and the spirit of the twelve days of Christmas. Featuring sacred songs and spirited dance tunes spanning the medieval era to the 18th century, Sunreturn brings together three accomplished musicians with deep roots in traditional music: Jude Pelley (bouzouki, vocals), Charlie Wilson (flutes), and Ellen Gibling (harp). Concerts take place in Arichat, West New Annan, Annapolis Royal and Lunenburg. Raised on Nova Scotia’s South Shore, Jude Pelley draws on a rich background in folk, bluegrass, and Scandinavian…",
+      "url": "https://musiqueroyale.com/event/2027/2027-01-02-sunreturn/",
+      "ticket_url": "https://www.canadahelps.org/en/charities/musique-royale-a-treasury-of-music-from-our-historic-past/events/sunreturn-in-arichat",
+      "price": "$10 at the door (youth free, age 18 and under)",
       "category": "music",
-      "source": "school_of_arts"
+      "source": "musique_royale"
     },
     {
       "title": "Lunenburg Farmers Market",
@@ -63,7 +64,32 @@
       "category": "community",
       "source": "manual_seed",
       "date": "2027-01-07"
+    },
+    {
+      "title": "Lunenburg Farmers Market",
+      "time": "8:00 AM",
+      "end_time": "12:00 PM",
+      "venue": "Lunenburg Community Centre",
+      "location": "Blockhouse Hill Rd, Lunenburg",
+      "description": "Weekly farmers market with local produce, meat, seafood, baked goods, and artisan vendors.",
+      "url": "https://lunenburgfarmersmarketns.ca/",
+      "price": "Free",
+      "category": "community",
+      "source": "manual_seed",
+      "date": "2027-01-14"
+    },
+    {
+      "title": "LHS Speaker Series: Dr. Sara Spike — Powers Brothers Foghorns of Lunenburg",
+      "date": "2027-01-14",
+      "time": "7:00 PM",
+      "venue": "Fisheries Museum Boat Shop",
+      "location": "14 Burma Rd, Lunenburg",
+      "description": "Knaut-Rhuland House Winter Speaker Series. Storm date: January 21. $10 suggested donation.",
+      "url": "https://lunenburgheritagesociety.ca/blogs/events/knaut-rhuland-house-winter-speaker-series",
+      "price": "$10 suggested",
+      "category": "community",
+      "source": "manual_seed"
     }
   ],
-  "last_updated": "2026-12-30T19:06:45-04:00"
+  "last_updated": "2026-12-31T07:06:23-04:00"
 }
