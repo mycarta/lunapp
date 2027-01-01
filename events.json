@@ -1,32 +1,6 @@
 {
   "events": [
     {
-      "title": "Lunenburg Farmers Market",
-      "time": "8:00 AM",
-      "end_time": "12:00 PM",
-      "venue": "Lunenburg Community Centre",
-      "location": "Blockhouse Hill Rd, Lunenburg",
-      "description": "Weekly farmers market with local produce, meat, seafood, baked goods, and artisan vendors.",
-      "url": "https://lunenburgfarmersmarketns.ca/",
-      "price": "Free",
-      "category": "community",
-      "source": "manual_seed",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "New Year’s Eve Drag Show & Dance 2027",
-      "date": "2026-12-31",
-      "venue": "Old Confidence Lodge",
-      "location": "3831 Nova Scotia 332, Riverport",
-      "description": "Thurs, Dec 31 • 8 PM $35 + fees , or $99 with dinner at Dear Emma Pizza & Wine Bar Ring in the New Year at the hottest party on the South Shore! Get your tickets now; last year we sold out !",
-      "url": "https://www.oldconfidence.ca/events/new-years-eve-lunenburg",
-      "ticket_url": "https://www.eventbrite.com/e/new-years-eve-old-confidence-lodge-tickets-2004707778932?aff=oddtdtcreator&keep_tld=true",
-      "price": "$35 + fees",
-      "category": "theater",
-      "source": "old_confidence_lodge",
-      "ics_url": "https://www.oldconfidence.ca/events/new-years-eve-lunenburg?format=ical"
-    },
-    {
       "title": "Sunreturn",
       "date": "2027-01-02",
       "time": "2:00 PM",
@@ -78,5 +52,5 @@
       "source": "manual_seed"
     }
   ],
-  "last_updated": "2026-12-31T19:06:06-04:00"
+  "last_updated": "2027-01-01T07:06:33-04:00"
 }
